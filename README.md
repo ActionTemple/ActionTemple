@@ -6,7 +6,7 @@
 
 **About Me**
 
-Computer Science graduate (BSc Cybernetics) with a background in teaching transitioning to software development.
+Computer Science graduate (BSc Cybernetics) transitioning to software development after a successful career in teaching.
 Inspired by enthusiasm for the 8 and 16 bit era of computing, my final project for CS50P (Python) was a fully functioning, moderately complex text adventure, The Big House, which playtesters (my friends) have reported sufficiently challenging not to have been able to complete in an evening.
 You can have a go at the Flask web version [here](https://andrew-waddington.onrender.com/big-house), or watch a video demo [here](https://youtu.be/hfWx1SkJ-mA).
 
